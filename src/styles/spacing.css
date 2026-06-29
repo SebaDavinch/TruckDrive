@@ -1,0 +1,55 @@
+/* TruckDrive — Spacing, radii, shadows, borders, motion, layout */
+
+:root {
+  /* ---- Spacing scale (4px base) ---- */
+  --space-0:  0;
+  --space-1:  2px;
+  --space-2:  4px;
+  --space-3:  6px;
+  --space-4:  8px;
+  --space-5:  12px;
+  --space-6:  16px;
+  --space-7:  20px;
+  --space-8:  24px;
+  --space-9:  32px;
+  --space-10: 40px;
+  --space-11: 48px;
+  --space-12: 64px;
+  --space-13: 80px;
+  --space-14: 96px;
+
+  /* ---- Radii — industrial: tight, mechanical ---- */
+  --radius-xs:  3px;
+  --radius-sm:  6px;
+  --radius-md:  10px;  /* default control radius */
+  --radius-lg:  14px;  /* cards */
+  --radius-xl:  20px;  /* hero panels */
+  --radius-pill: 999px;
+  --radius-plate: 7px; /* license-plate corners */
+
+  /* ---- Shadows — crisp, low-spread, slightly warm ---- */
+  --shadow-xs: 0 1px 2px rgba(14,17,22,0.06);
+  --shadow-sm: 0 1px 3px rgba(14,17,22,0.08), 0 1px 2px rgba(14,17,22,0.04);
+  --shadow-md: 0 4px 12px rgba(14,17,22,0.08), 0 2px 4px rgba(14,17,22,0.04);
+  --shadow-lg: 0 12px 32px rgba(14,17,22,0.12), 0 4px 8px rgba(14,17,22,0.05);
+  --shadow-xl: 0 24px 64px rgba(14,17,22,0.18);
+  --shadow-accent: 0 6px 18px rgba(255,107,26,0.32);
+  --shadow-inset: inset 0 1px 0 rgba(255,255,255,0.06);
+
+  /* ---- Borders ---- */
+  --border-width: 1px; /* @kind other */
+  --border-width-strong: 2px; /* @kind other */
+
+  /* ---- Motion ---- */
+  --ease-out:   cubic-bezier(0.2, 0.7, 0.2, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.5, 0, 0.2, 1); /* @kind other */
+  --ease-snap:  cubic-bezier(0.3, 1.4, 0.5, 1); /* @kind other */
+  --dur-fast:   120ms; /* @kind other */
+  --dur-base:   200ms; /* @kind other */
+  --dur-slow:   360ms; /* @kind other */
+
+  /* ---- Layout ---- */
+  --container-max: 1240px; /* @kind other */
+  --sidebar-w: 248px; /* @kind other */
+  --topbar-h: 60px; /* @kind other */
+}

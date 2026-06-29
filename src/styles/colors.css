@@ -1,0 +1,95 @@
+/* TruckDrive — Color tokens
+   Light-first system. Warm graphite neutrals + safety-orange accent.
+   Base ramps first, semantic aliases at the bottom. */
+
+:root {
+  /* ---- Neutrals: warm graphite (the "asphalt & steel" ramp) ---- */
+  --ink-900: #0E1116; /* near-black — dark headers, footers, cab UI */
+  --ink-800: #161B22;
+  --ink-700: #232A33;
+  --ink-600: #39424E;
+  --ink-500: #5A6573; /* muted text */
+  --ink-400: #828D9B;
+  --ink-300: #AEB7C2;
+  --ink-200: #D5DBE2; /* hairline borders */
+  --ink-150: #E1E6EB;
+  --ink-100: #E9EDF1; /* sunken surface */
+  --ink-50:  #F4F6F8; /* page background */
+  --ink-25:  #FAFBFC;
+  --white:   #FFFFFF;
+
+  /* ---- Brand: safety orange (the accent) ---- */
+  --orange-700: #B8480E;
+  --orange-600: #E25A12; /* pressed */
+  --orange-500: #FF6B1A; /* PRIMARY accent */
+  --orange-400: #FF8744; /* hover */
+  --orange-300: #FFA873;
+  --orange-200: #FFCDAC;
+  --orange-100: #FFE7D6; /* tint surface */
+  --orange-50:  #FFF3EB;
+
+  /* ---- Semantic hues ---- */
+  --green-600: #128048;
+  --green-500: #19A45B; /* success / online / on-route */
+  --green-100: #DBF3E5;
+
+  --blue-600:  #0F6FD6;
+  --blue-500:  #1F8FFF; /* info / links */
+  --blue-100:  #DBEDFF;
+
+  --amber-600: #C97E00;
+  --amber-500: #F5A300; /* warning / idle */
+  --amber-100: #FCEFCB;
+
+  --red-600:   #C22A1F;
+  --red-500:   #E23B2E; /* danger / offline / penalty */
+  --red-100:   #FBDDDA;
+
+  /* ---- Tier/rank metals (leaderboards, fleet condition) ---- */
+  --metal-gold:   #E8B33A;
+  --metal-silver: #AAB4BE;
+  --metal-bronze: #C5803E;
+
+  /* ================= SEMANTIC ALIASES ================= */
+
+  /* Surfaces */
+  --bg-page:        var(--ink-50);
+  --surface-card:   var(--white);
+  --surface-sunken: var(--ink-100);
+  --surface-raised: var(--white);
+  --surface-dark:   var(--ink-900);
+  --surface-dark-2: var(--ink-800);
+  --surface-accent-tint: var(--orange-50);
+
+  /* Text */
+  --text-strong:   var(--ink-900);
+  --text-body:     var(--ink-700);
+  --text-muted:    var(--ink-500);
+  --text-faint:    var(--ink-400);
+  --text-on-dark:  #FFFFFF;
+  --text-on-dark-muted: rgba(255,255,255,0.64);
+  --text-on-accent: #FFFFFF;
+  --text-link:     var(--blue-600);
+
+  /* Borders */
+  --border-subtle:  var(--ink-200);
+  --border-strong:  var(--ink-300);
+  --border-on-dark: rgba(255,255,255,0.12);
+  --border-accent:  var(--orange-500);
+
+  /* Accent */
+  --accent:        var(--orange-500);
+  --accent-hover:  var(--orange-400);
+  --accent-press:  var(--orange-600);
+  --accent-tint:   var(--orange-100);
+  --on-accent:     #FFFFFF;
+
+  /* Status */
+  --status-online:  var(--green-500);
+  --status-idle:    var(--amber-500);
+  --status-offline: var(--ink-400);
+  --status-danger:  var(--red-500);
+
+  /* Focus */
+  --focus-ring: 0 0 0 3px rgba(255,107,26,0.35);
+}

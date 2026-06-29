@@ -1,0 +1,72 @@
+/* TruckDrive — Typography tokens */
+
+:root {
+  /* Families */
+  --font-display: 'Tektur', 'Onest', system-ui, sans-serif;
+  --font-sans:    'Onest', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Weights */
+  --fw-regular: 400; /* @kind font */
+  --fw-medium:  500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:    700; /* @kind font */
+  --fw-display: 800; /* @kind font */
+
+  /* Type scale (px). Display uses Tektur; text uses Onest. */
+  --fs-display-2xl: 72px;
+  --fs-display-xl:  56px;
+  --fs-display-lg:  44px;
+  --fs-display-md:  34px;
+  --fs-title-lg:    26px;
+  --fs-title-md:    21px;
+  --fs-title-sm:    18px;
+  --fs-body-lg:     17px;
+  --fs-body:        15px;
+  --fs-body-sm:     13px;
+  --fs-caption:     12px;
+  --fs-micro:       11px;
+
+  /* Line heights */
+  --lh-tight:   1.05; /* @kind font */
+  --lh-snug:    1.2; /* @kind font */
+  --lh-normal:  1.45; /* @kind font */
+  --lh-relaxed: 1.6; /* @kind font */
+
+  /* Letter spacing — wide tracking on uppercase labels is a brand signature */
+  --ls-display: -0.01em; /* @kind font */
+  --ls-tight:   -0.01em; /* @kind font */
+  --ls-normal:  0; /* @kind font */
+  --ls-label:   0.08em; /* @kind font */  /* uppercase eyebrows / nav labels */
+  --ls-plate:   0.12em; /* @kind font */  /* license-plate style */
+}
+
+/* Base element styling so consumers inherit sensible defaults */
+html {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Utility helpers (optional; tokens are the contract) */
+.td-eyebrow {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.td-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  letter-spacing: var(--ls-display);
+  line-height: var(--lh-tight);
+  color: var(--text-strong);
+}
+.td-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
